@@ -1,0 +1,33 @@
+# Image and Text to Malayalam Speech Conversion System
+
+## Requirements
+
+### Core Dependencies
+- python >= 3.8
+- tkinter (built-in)
+
+### Optional Dependencies (install as needed)
+
+# For Drag & Drop functionality
+tkinterdnd2
+
+# For Image Processing
+Pillow
+
+# For OCR
+easyocr
+
+# For Image Captioning
+transformers
+torch
+accelerate
+
+# For Translation
+googletrans
+
+# For Text-to-Speech
+gtts
+pyttsx3
+
+# For Audio Playback (if needed)
+pygame
